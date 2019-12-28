@@ -1,0 +1,4 @@
+- **Meetings**
+	- [2019-12-14](https://github.com/The-Quantum-Blockchain-Project/Board-Members-Discussions/blob/master/Meetings/2019-12-14.md)
+	- [2019-12-27](https://github.com/The-Quantum-Blockchain-Project/Board-Members-Discussions/blob/master/Meetings/2019-12-27.md)
+	- [2019-12-28](https://github.com/The-Quantum-Blockchain-Project/Board-Members-Discussions/blob/master/Meetings/2019-12-28.md)
